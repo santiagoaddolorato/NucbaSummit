@@ -10,8 +10,9 @@
 }
 html {
   scroll-behavior: smooth;
-  scroll-margin-top: 100px;
+  scroll-padding-top: 100px;
 }
+
 body {
   width: 100%;
   color: white;
@@ -471,8 +472,8 @@ button:hover {
     align-items: center;
     gap: 20px;
   }
-  /*  .footer-terms {
+  .footer-terms {
     justify-content: center;
     align-items: center;
-  } */
+  }
 }
